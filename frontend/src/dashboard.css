@@ -1,0 +1,61 @@
+.shell .sidebar nav { gap: 5px; margin: 24px 0 22px; }
+.sidebar-advanced { border: 0; padding: 0; }
+.sidebar-advanced summary { padding: 9px 10px; color: var(--muted); font-size: 13px; }
+.sidebar-advanced a { margin-left: 5px; }
+.top-actions { align-items: center; gap: 8px; margin-left: auto; }
+.section-tabs { display: flex; flex-wrap: wrap; gap: 5px; width: fit-content; max-width: 100%;
+  padding: 4px; background: var(--sidebar); border: 1px solid var(--border); border-radius: 10px; }
+.section-tabs a { padding: 7px 11px; border-radius: 6px; color: var(--muted); font-weight: 550; font-size: 13px; }
+.section-tabs a:is(.active, :hover) { color: var(--text); background: var(--raised); }
+.workspace-mode { display: flex; align-items: center; gap: 7px; color: var(--muted); font-size: 12px; white-space: nowrap; }
+.workspace-mode i { width: 6px; height: 6px; border-radius: 50%; background: var(--accent); }
+
+.auth-model::before { content: ""; position: absolute; inset: 0; pointer-events: none;
+  background-image: radial-gradient(#aec1ef45 1px, transparent 1px); background-size: 21px 21px;
+  mask-image: radial-gradient(ellipse, #000 7%, transparent 71%); }
+.orbit-model { position: absolute; inset: 0; }
+.orbit-model canvas { display: block; width: 100%; height: 100%; }
+.orbit-fallback { position: absolute; inset: 0; display: grid; place-items: center; pointer-events: none; }
+.orbit-fallback span { position: absolute; width: 48%; height: 41%; border: 1px solid #bfadff9c; border-radius: 50%; transform: rotate(-29deg); }
+.orbit-fallback span:nth-child(2) { width: 54%; height: 28%; border-color: #9effdc93; transform: rotate(41deg); }
+.orbit-fallback i { display: block; width: 27%; max-width: 135px; aspect-ratio: 1; border-radius: 50%;
+  background: radial-gradient(circle at 30% 20%, #d7fff1, #aebdfd 36%, #495caa 66%, #2b315a 83%);
+  box-shadow: 0 0 30px #b2c4ff65; }
+.orbit-ready .orbit-fallback { display: none; }
+.dashboard-title { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 2px; }
+.dashboard-title h2 { font-size: 18px; }
+.dashboard-title select { min-height: 32px; padding: 5px 8px; font-size: 12px; }
+.dashboard-stats .stat { min-height: 97px; }
+.starter-agents { display: grid; gap: 10px; }
+.starter-agents h2 { font-size: 16px; }
+.starter-card { display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  padding: 14px; text-align: left; color: var(--text); cursor: pointer; }
+.starter-card:is(:hover, [aria-pressed="true"]) { border-color: var(--accent); }
+.starter-card small { display: block; color: var(--muted); margin-top: 4px; }
+.starter-card svg { flex-shrink: 0; color: var(--accent); }
+.run-list { list-style: none; margin: 0; padding: 0 15px 7px; }
+.run-list li { border-top: 1px solid var(--border); }
+.run-list a { display: flex; align-items: center; gap: 10px; padding: 10px 0; color: var(--text); }
+.run-list a:hover .run-name strong { color: var(--accent); }
+.run-icon { display: grid; place-items: center; width: 34px; height: 34px; flex: 0 0 34px; border-radius: 8px;
+  background: var(--raised); color: var(--accent); }
+.run-name { min-width: 0; margin-right: auto; }
+.run-name strong, .run-name small { display: block; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.run-name small { color: var(--muted); margin-top: 3px; font-size: 11px; }
+.advanced-panel { background: var(--panel); padding: 13px 15px; }
+.advanced-panel summary { font-weight: 630; }
+
+.auth-intro {
+  background: radial-gradient(ellipse at 67% 44%, #344967 0%, #202940 48%, #151a2a 83%);
+  border-right-color: #343c56; padding: clamp(29px, 5vw, 72px);
+}
+.auth-model { position: absolute; top: 12%; bottom: 26%; left: 2%; right: 2%; }
+.auth-message { margin-top: 0; }
+
+@media (max-width: 760px) {
+  .auth-intro { min-height: 242px; padding: 22px; border-right: 0; }
+  .auth-message { margin-top: 40px; max-width: 65%; }
+  .auth-message h1 { font-size: clamp(25px, 5vw, 35px); }
+  .auth-message p { font-size: 12px; }
+  .auth-model { inset: 16px 0 5px 55%; }
+}
